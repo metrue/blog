@@ -20,12 +20,12 @@
           "country": "US",
           "platform": "web",
           "reactions": {},
-          "resolved": false,
+          "resolved": true,
           "createdAt": "2026-11-30T01:23:02.140Z",
           "hidden": false
         }
       ],
-      "resolved": false,
+      "resolved": true,
       "createdAt": "2026-11-30T01:23:02.140Z"
     },
     {
@@ -47,12 +47,12 @@
           "country": "US",
           "platform": "web",
           "reactions": {},
-          "resolved": false,
+          "resolved": true,
           "createdAt": "2026-11-30T02:29:24.847Z",
           "hidden": false
         }
       ],
-      "resolved": false,
+      "resolved": true,
       "createdAt": "2026-11-30T02:29:24.847Z"
     }
   ],

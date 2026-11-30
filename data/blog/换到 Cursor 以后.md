@@ -1,7 +1,7 @@
 ---
 title: 换到 Cursor 以后，工程师要做的事更多了
 date: 2026-11-29T14:20:00.000Z
-status: draft
+status: published
 ---
 
 最近因为各种原因，我们不得不从 Claude Code 和 Codex 全面转到 Cursor。

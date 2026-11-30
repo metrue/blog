@@ -27,6 +27,33 @@
       ],
       "resolved": false,
       "createdAt": "2026-11-30T01:23:02.140Z"
+    },
+    {
+      "id": "hl_42c8525a-4fec-4cc0-b0d1-0fc34448e0e5",
+      "anchor": {
+        "startOffset": 449,
+        "endOffset": 496,
+        "exact": "GLM 和 Kimi 在有的任务上已经接近 frontier，一条很长的工具轨迹则更容易走丢。",
+        "prefix": "一个更通用的 frontier 模型更稳，开放的推理则常常更弱。",
+        "suffix": "\n模型是大脑，但它没有记忆，也没有手。每一次调用，它只读 har"
+      },
+      "thread": [
+        {
+          "id": "cm_cf298791-b1d5-40a1-843a-bf2daaef61fa",
+          "parentId": null,
+          "body": "I  am not sure this is true or not, so let's not include this statement in our blog post.",
+          "authorName": null,
+          "fingerprint": "68cd06834bf7_US_web_04de8288",
+          "country": "US",
+          "platform": "web",
+          "reactions": {},
+          "resolved": false,
+          "createdAt": "2026-11-30T02:29:24.847Z",
+          "hidden": false
+        }
+      ],
+      "resolved": false,
+      "createdAt": "2026-11-30T02:29:24.847Z"
     }
   ],
   "schemaVersion": 1

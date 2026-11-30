@@ -1,0 +1,33 @@
+{
+  "postId": "换到 Cursor 以后",
+  "highlights": [
+    {
+      "id": "hl_17f0c570-7c28-4bf7-baa2-17aae6b98ea9",
+      "anchor": {
+        "startOffset": 218,
+        "endOffset": 260,
+        "exact": "Cursor 里我们能用的是 Claude、Composer、GLM 和 Kimi。",
+        "prefix": "ursor 是另一套循环。同一个模型，换一套循环，行为也会变。\n",
+        "suffix": "它们不是一档。用到接近 frontier 的 Claude 时，"
+      },
+      "thread": [
+        {
+          "id": "cm_bba2eebc-81cb-4371-920f-ac4c60c92b4f",
+          "parentId": null,
+          "body": "It's not correct, we cannot use Claude,  just Grok, Composer, GLM, and Kimi.",
+          "authorName": null,
+          "fingerprint": "68cd06834bf7_US_web_04de8288",
+          "country": "US",
+          "platform": "web",
+          "reactions": {},
+          "resolved": false,
+          "createdAt": "2026-11-30T01:23:02.140Z",
+          "hidden": false
+        }
+      ],
+      "resolved": false,
+      "createdAt": "2026-11-30T01:23:02.140Z"
+    }
+  ],
+  "schemaVersion": 1
+}
